@@ -9,7 +9,7 @@ resource "container" "vector-search" {
   }
 
   image {
-    name = "derekgervais396/instruqt-tutorials:vector-search-9f3f3a6"
+    name = "derekgervais396/instruqt-tutorials:vector-search-3a2c4da"
   }
 
   # All LLM requests are routed through the LiteLLM proxy provided by the litellm module.

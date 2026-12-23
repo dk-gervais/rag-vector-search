@@ -48,7 +48,13 @@ resource "terminal" "term_ch1" {
   working_directory = "/home/code/src/challenge-1"
 }
 
-resource "terminal" "term_home" {
+resource "terminal" "term_ch2" {
+  target            = resource.container.vector-search
+  shell             = "/bin/bash"
+  working_directory = "/home/code"
+}
+
+resource "terminal" "term_ch3" {
   target            = resource.container.vector-search
   shell             = "/bin/bash"
   working_directory = "/home/code"
