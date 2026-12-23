@@ -1,4 +1,6 @@
 module "litellm" {
-  source  = "intersystems/litellm"
-  version = "1.0.8"
+  source = "intersystems/litellm"
+  variables = {
+  }
+  version = "1.0.9"
 }
