@@ -86,7 +86,7 @@ with engine.connect() as conn:
                 (note, sentiment, note_vector)
                 VALUES (:note, :sentiment, TO_VECTOR(:note_vector))
             """)
-            conn.execute(sql, {
+            _ = conn.execute(sql, {
                 'note': row['note'],
                 'sentiment': row['sentiment'],
                 'note_vector': str(row['note_vector'])

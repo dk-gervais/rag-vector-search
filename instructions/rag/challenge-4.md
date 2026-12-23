@@ -54,6 +54,6 @@ streamlit run app.py --server.port 8080
 ```
 On the **app** tab, test the behavior of our updated app by submitting our original query: "How is Beyond Meat doing?" Now that we've impemented our RAG pattern, how does the response differ from what we saw in Challenge 1? Navigate to the **code** tab and create a file named `rag_response.txt` in the `challenge-4` folder to hold the app's updated response.
 
-Feel free to test the app with other queries as well, and take note of how it behaves over the course of a conversation. While we've improved the relevance of the app's answers using RAG, our app still has limitations: It doesn't have any "memory" of the current conversation, nor does it provide information on the documents it used to generate a response. We'll implement these features in the next challenge.
+Feel free to test the app with other queries as well, and take note of how it behaves over the course of a conversation. While we've improved the relevance of the app's answers using RAG, our app still has limitations: It doesn't have any "memory" of the current conversation, nor does it have any guardrails to keep its answers grounded in the documents we provide. We'll implement these features in the next challenge.
 
 <instruqt-task id="ch4_answer"></instruqt-task>

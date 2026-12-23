@@ -2,7 +2,9 @@ resource "lab" "main" {
   title       = "RAG using InterSystems IRIS Vector Search"
   description = "Build a Retrieval Augmented Generation AI chatbot that leverages InterSystems IRIS vector search to provide up-to-date and accurate responses to users."
 
-  # Matches the original track: 50 minute limit, 10 minute extension, 5 minute idle timeout.
+  # 50 minute limit and 10 minute extension match the original track. The idle timeout is
+  # longer than the track's 5 minutes: the idle clock already runs while the sandbox boots
+  # (~3 minutes) and waits for the learner to click "Enter lab".
   settings {
     theme = "modern-dark"
 
@@ -13,7 +15,7 @@ resource "lab" "main" {
 
     idle {
       enabled = true
-      timeout = "5m"
+      timeout = "15m"
     }
   }
 
@@ -21,7 +23,7 @@ resource "lab" "main" {
 
   content {
     chapter "rag" {
-      title = "RAG using InterSystems IRIS Vector Search"
+      title = "Challenges"
 
       page "challenge-1" {
         reference = resource.page.challenge-1

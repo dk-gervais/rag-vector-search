@@ -7,6 +7,9 @@ streamlit run app.py --server.port 8080
 ```
 Finally, navigate to the **app** tab to see the application running. Note that this application doesn't currently interact with InterSystems IRIS; it only calls out to the LLM, which formulates a response based on its original training data.
 
+> [!NOTE]
+> The first response can take a little while as the app starts up. If nothing appears after a minute or so, click the refresh button next to the **app** tab and submit the prompt again.
+
 There is a pre-filled prompt in the text box. Click **Submit** to get a response to this prompt from the LLM. Note the response that you get; according to the chatbot, is Beyond Meat doing well? Take note of the LLM's answer: Navigate to the **code** tab and create a new file named `initial-answer.txt`. Copy and paste the chatbot's response into `initial-answer.txt` and then save the file before continuing to the next exercise.
 > [!NOTE]
 > You can create a new file by clicking the "New file" button next to a folder in the file explorer sidebar:
